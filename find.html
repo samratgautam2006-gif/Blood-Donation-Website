@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Find Blood Donor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Find Blood Donor</h1>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="find.html">Find Donor</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Search Donor</h2>
+    <p>Select the blood group and location to find registered donors in your area.</p>
+
+    <form>
+        Blood Group:
+        <select>
+            <option>A+</option> <option>A-</option>
+            <option>B+</option> <option>B-</option>
+            <option>O+</option> <option>O-</option>
+            <option>AB+</option> <option>AB-</option>
+        </select>
+        Location: <input type="text" placeholder="Enter city">
+        <input type="submit" value="Search">
+    </form>
+
+    <h2>Available Donors</h2>
+    <p>Below is a list of registered donors. Contact them directly for blood donation.</p>
+
+    <table>
+        <tr><th>Name</th><th>Blood Group</th><th>Location</th><th>Phone</th></tr>
+        <tr><td>Ram Sharma</td><td>O+</td><td>Kathmandu</td><td>9800000001</td></tr>
+        <tr><td>Sita Rai</td><td>A+</td><td>Lalitpur</td><td>9800000002</td></tr>
+        <tr><td>Hari Thapa</td><td>B+</td><td>Bhaktapur</td><td>9800000003</td></tr>
+        <tr><td>Gita Karki</td><td>AB+</td><td>Pokhara</td><td>9800000004</td></tr>
+        <tr><td>Shyam Gurung</td><td>O-</td><td>Butwal</td><td>9800000005</td></tr>
+    </table>
+
+</div>
+
+</body>
+</html>

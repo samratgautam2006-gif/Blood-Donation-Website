@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: darkred;
+}
+
+nav {
+    background-color: #b30000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+form {
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 7px;
+    margin-top: 8px;
+}
+
+input[type="submit"] {
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: darkred;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background-color: #b30000;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1024px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+        font-size: 18px;
+    }
+
+    input, select {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    table, th, td {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    input, select {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    table, th, td {
+        font-size: 12px;
+    }
+}
